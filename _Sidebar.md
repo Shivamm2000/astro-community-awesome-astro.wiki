@@ -1,1 +1,1 @@
-(https://github.com/nuxt/nuxt/wiki/Mermid.jpg)> 
+[[Best Practices]](https://github.com/nuxt/nuxt/wiki/Mermid.jpg)> 
